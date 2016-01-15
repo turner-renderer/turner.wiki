@@ -1,3 +1,3 @@
 Formats:
 
-https://de.wikipedia.org/wiki/Wavefront_OBJ
+https://en.wikipedia.org/wiki/Wavefront_.obj_file
